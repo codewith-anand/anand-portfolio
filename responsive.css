@@ -1,0 +1,319 @@
+/* =========================================
+        MOBILE MENU
+========================================= */
+
+@media (max-width: 768px) {
+
+    .navbar {
+
+        position: relative;
+
+    }
+
+    .nav-links {
+
+        position: absolute;
+
+        top: 75px;
+
+        right: 0;
+
+        width: 220px;
+
+        padding: 20px;
+
+        display: flex;
+
+        flex-direction: column;
+
+        gap: 20px;
+
+        border-radius: 20px;
+
+        background: rgba(15, 23, 42, 0.95);
+
+        border: 1px solid rgba(255, 255, 255, 0.1);
+
+        backdrop-filter: blur(20px);
+
+        opacity: 0;
+
+        visibility: hidden;
+
+        transform: translateY(-10px);
+
+        transition: 0.3s ease;
+
+        z-index: 100;
+
+    }
+
+    .nav-links.show-menu {
+
+        opacity: 1;
+
+        visibility: visible;
+
+        transform: translateY(0);
+
+    }
+
+    .nav-links li {
+
+        width: 100%;
+
+    }
+
+    .nav-links a {
+
+        display: block;
+
+        width: 100%;
+
+        padding: 10px;
+
+    }
+
+}
+/* =========================================
+                FOOTER RESPONSIVE
+========================================= */
+
+@media(max-width: 768px) {
+
+    .footer-content {
+
+        flex-direction: column;
+
+        text-align: center;
+
+    }
+
+    .footer-bottom {
+
+        flex-direction: column;
+
+        gap: 10px;
+
+        text-align: center;
+
+    }
+
+}
+/* =========================================
+            CONTACT RESPONSIVE
+========================================= */
+
+@media(max-width: 992px) {
+
+    .contact-wrapper {
+
+        grid-template-columns: 1fr;
+
+        gap: 50px;
+
+    }
+
+}
+
+
+@media(max-width: 768px) {
+
+    .contact-section {
+
+        padding: 80px 0;
+
+    }
+
+    .contact-info h3 {
+
+        font-size: 2rem;
+
+    }
+
+    .contact-form {
+
+        padding: 25px;
+
+    }
+
+    .social-links {
+
+        flex-wrap: wrap;
+
+    }
+
+}
+/* =========================================
+            PROJECTS RESPONSIVE
+========================================= */
+
+@media(max-width:992px){
+
+    .projects-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .projects-section{
+
+        padding:80px 0;
+
+    }
+
+    .project-top{
+
+        align-items:flex-start;
+
+        flex-direction:column;
+
+    }
+
+    .project-links{
+
+        flex-direction:column;
+
+    }
+
+    .project-btn{
+
+        text-align:center;
+
+    }
+
+}
+/* =========================================
+            SKILLS RESPONSIVE
+========================================= */
+
+@media(max-width:992px){
+
+    .skills-grid{
+
+        grid-template-columns: repeat(2, 1fr);
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .skills-section{
+
+        padding:80px 0;
+
+    }
+
+    .skills-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+/* =========================================
+            ABOUT RESPONSIVE
+========================================= */
+
+@media(max-width:768px){
+
+    .about-section{
+
+        padding:80px 0;
+
+    }
+
+    .section-heading h2{
+
+        font-size:2.3rem;
+
+    }
+
+    .about-content{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .glass-card{
+
+        padding:30px;
+
+    }
+
+}
+
+@media(max-width:992px){
+
+    .hero-content{
+
+        flex-direction:column-reverse;
+
+        text-align:center;
+
+        gap:60px;
+
+    }
+
+    .hero-text p{
+
+        margin:auto;
+
+        margin-bottom:40px;
+
+    }
+
+    .hero-buttons{
+
+        justify-content:center;
+
+    }
+
+    .profile-card{
+
+        width:340px;
+        height:340px;
+
+    }
+
+    .profile-card img{
+
+        width:240px;
+        height:240px;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .hero-text h1{
+
+        font-size:3.5rem;
+
+    }
+
+    .hero-text h2{
+
+        font-size:1.5rem;
+
+    }
+
+    .nav-links{
+
+        display:none;
+
+    }
+
+    .menu-btn{
+
+        display:block;
+
+    }
+
+}
